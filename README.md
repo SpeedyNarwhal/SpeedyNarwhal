@@ -6,31 +6,22 @@ Interested in machine learning, artificial intelligence,
 and building practical software applications.
 
 ### Technologies
-- Languages: Python, Java, Power Platform
+- Languages: Python, Java
 - ML/AI: NumPy, PyTorch, Hugging Face
-- Tools: Git, Docker
+- Tools: Git, Docker, Power Platform
 
 ### Featured Projects
-- TBD
-<!--
+- [Fashion-MNIST Classification Study](https://github.com/SpeedyNarwhal/fashion-mnist-classification-study)
+  Comparing a from-scratch MLP, CNN, and ResNet-18.
 
-- 
+- [AG News Transformer Study](https://github.com/SpeedyNarwhal/ag-news-transformer-sequence-study)
+  Investigating sequence length and partial fine-tuning
+  with DistilBERT.
+<!--
+- [Goblet Gobblers AI](...)
+  Game-playing agent using minimax and alpha-beta pruning.
 -->
 ### Links
 - [LinkedIn](https://www.linkedin.com/in/laurier-lefebvre/)
-- [Resume]
-
-<!--
-**SpeedyNarwhal/SpeedyNarwhal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<!-- - [Resume](...)
 -->
