@@ -1,0 +1,135 @@
+# Single source of truth for Laurier Lefebvre CVs.
+# Edit this file, then run: node generate.mjs
+# Outputs: Laurier_Lefebvre_CV_Software.docx, Laurier_Lefebvre_CV_AIML.docx
+
+contact:
+  name: Laurier Lefebvre
+  email: laurier@lefebvremail.com
+  phone: "(613) 809-5550"
+  location: Montréal, QC
+  linkedin: https://www.linkedin.com/in/laurier-lefebvre/
+  linkedin_label: linkedin.com/in/laurier-lefebvre
+  github: https://github.com/SpeedyNarwhal
+  github_label: github.com/SpeedyNarwhal
+
+education:
+  degree: B.Sc. Computer Science — Artificial Intelligence
+  school: McGill University
+  location: Montréal, QC
+  dates: Sept 2023 – Expected Fall 2027
+  gpa: "3.65 / 4.0"
+
+# Coursework lists differ by version (order = display order)
+coursework:
+  software:
+    - Software Design
+    - Database Systems
+    - Algorithms and Data Structures
+    - Algorithm Design
+    - Programming Languages and Paradigms
+    - COMP 424 Artificial Intelligence
+    - COMP 551 Applied Machine Learning
+  aiml:
+    - COMP 551 Applied Machine Learning
+    - COMP 424 Artificial Intelligence
+    - ECSE 552 Deep Learning (in progress, Winter 2027)
+    - Intro to Data Science
+    - Algorithms and Data Structures
+    - Algorithm Design
+    - Software Design
+
+experience:
+  - id: ucpr-swe
+    title: Student Software Engineer
+    org: United Counties of Prescott and Russell
+    location: L’Orignal, ON
+    dates: May 2026 – Aug 2026
+    versions: [software, aiml]
+    bullets:
+      - "Led requirements gathering and end-to-end design of two internal reservation apps (Power Apps, Power Automate, SharePoint), owning key UX and implementation decisions."
+      - "Built a shared-workspace reservation app with an interactive floor plan for viewing workspace details and booking available spaces."
+      - "Developed a shared-resource and vehicle reservation app with checkout/return workflows and a Geotab API integration."
+      - "Replaced manager-run manual processes with self-service tools used by 100+ employees; wrote user tutorials to support rollout and adoption."
+
+  - id: ucpr-it
+    title: Information Technology Student
+    org: United Counties of Prescott and Russell
+    location: L’Orignal, ON
+    dates: Summers 2024 & 2025
+    versions: [software, aiml]
+    bullets:
+      - "Triaged and resolved issues from a queue of 300+ support tickets, working independently and with the IT team as needed."
+      - "Configured and deployed 200+ computers, cameras, phones, and tablets for integration with organizational systems."
+
+  - id: tucker-house
+    title: Social Media Coordinator
+    org: Tucker House Renewal Centre
+    location: Rockland, ON
+    dates: June 2023 – Aug 2023
+    versions: []  # omit by default; add software/aiml if you want it back
+    bullets:
+      - "Created and published 20+ bilingual social posts and improved the organization’s website and registration workflows."
+
+projects:
+  - id: mtg-price-checker
+    name: MTG Price Checker
+    stack: Python
+    url: https://github.com/SpeedyNarwhal/MTG-Price-Checker
+    versions: [software]
+    bullets:
+      - "Built a desktop/CLI tool that compares Magic: The Gathering singles prices across Canadian retailers and generates per-store shopping lists from a decklist."
+      - "Packaged a Windows executable release with live progress UI and a price matrix highlighting cheapest options."
+
+  - id: distilbert-ag-news
+    name: AG News DistilBERT Sequence Study
+    stack: Python, PyTorch, Hugging Face
+    url: https://github.com/SpeedyNarwhal/ag-news-transformer-sequence-study
+    versions: [software, aiml]
+    bullets:
+      - "Fine-tuned DistilBERT for AG News topic classification, reaching 94.76% test accuracy with full fine-tuning."
+      - "Studied sequence-length and partial fine-tuning trade-offs; fine-tuning the last two blocks matched full fine-tuning within ~0.4 points while training faster and using less GPU memory."
+
+  - id: fashion-mnist
+    name: Fashion-MNIST Classification Study
+    stack: Python, NumPy, PyTorch
+    url: https://github.com/SpeedyNarwhal/fashion-mnist-classification-study
+    versions: [software, aiml]
+    bullets:
+      - "Compared a NumPy MLP implemented from scratch (backprop, SGD, regularization), a CNN, and transfer learning with pretrained ResNet-18."
+      - "CNN reached 91.54% test accuracy, outperforming the best MLP (88.41%) and a frozen ImageNet ResNet-18 head (87.98%)."
+
+  - id: got-dialogue
+    name: Game of Thrones Side-Character Dialogue Analysis
+    stack: Python, pandas, scikit-learn
+    url: https://github.com/SpeedyNarwhal/Game_of_Thrones_Side_Character_Dialogue_Analysis
+    versions: [aiml]
+    bullets:
+      - "Designed a thematic typology and manually annotated ~1,460 dialogue lines across three characters; reconciled labels via majority vote and inter-coder consensus."
+      - "Applied TF–IDF and season-level topic distributions; documented a reproducible analysis and report on GitHub."
+
+  - id: caterpillar
+    name: Caterpillar Game
+    stack: Java
+    url: https://github.com/SpeedyNarwhal/Caterpillar-Game
+    versions: []  # optional SWE filler if space allows later
+    bullets:
+      - "Implemented a linked-list caterpillar, 2D tile movement, and food effects (grow, reverse, recolor, remove segments)."
+
+skills:
+  software:
+    - "Languages: Python, Java, C"
+    - "Tools: Git, Power Apps, Power Automate, SharePoint, REST APIs"
+    - "Other: SQL / databases, bilingual (French & English)"
+  aiml:
+    - "Languages: Python, Java, C"
+    - "ML / Data: PyTorch, Hugging Face Transformers, NumPy, scikit-learn, pandas"
+    - "Tools: Git, Power Platform; bilingual (French & English)"
+
+versions:
+  software:
+    output: Laurier_Lefebvre_CV_Software.docx
+    # section order after header + education
+    sections: [experience, projects, skills]
+  aiml:
+    output: Laurier_Lefebvre_CV_AIML.docx
+    sections: [projects, experience, skills]

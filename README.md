@@ -21,7 +21,9 @@ and building practical software applications.
 - [Goblet Gobblers AI](...)
   Game-playing agent using minimax and alpha-beta pruning.
 -->
+
+- [Game of Thrones Side Character Dialogue Analysis](https://github.com/SpeedyNarwhal/Game_of_Thrones_Side_Character_Dialogue_Analysis) Manual topic annotation of GoT side-character dialogue with season-level distributions and TF-IDF analysis.
 ### Links
 - [LinkedIn](https://www.linkedin.com/in/laurier-lefebvre/)
-<!-- - [Resume](...)
--->
+- [Resume (Software Engineering)](cv/Laurier_Lefebvre_CV_Software.pdf)
+- [Resume (AI/ML)](cv/Laurier_Lefebvre_CV_AIML.pdf)
