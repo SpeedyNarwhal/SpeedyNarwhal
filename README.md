@@ -6,7 +6,7 @@ Interested in machine learning, artificial intelligence,
 and building practical software applications.
 
 ### Technologies
-- Languages: Python, Java
+- Languages: Python, Java, SQL
 - ML/AI: NumPy, PyTorch, Hugging Face
 - Tools: Git, Docker, Power Platform
 

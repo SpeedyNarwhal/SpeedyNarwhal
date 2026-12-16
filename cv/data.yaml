@@ -117,11 +117,11 @@ projects:
 
 skills:
   software:
-    - "Languages: Python, Java, C"
+    - "Languages: Python, Java, C, SQL"
     - "Tools: Git, Power Apps, Power Automate, SharePoint, REST APIs"
-    - "Other: SQL / databases, bilingual (French & English)"
+    - "Other: bilingual (French & English)"
   aiml:
-    - "Languages: Python, Java, C"
+    - "Languages: Python, Java, C, SQL"
     - "ML / Data: PyTorch, Hugging Face Transformers, NumPy, scikit-learn, pandas"
     - "Tools: Git, Power Platform; bilingual (French & English)"
 
