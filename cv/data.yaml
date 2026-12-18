@@ -1,6 +1,34 @@
-# Single source of truth for Laurier Lefebvre CVs.
+# Single source of truth for Laurier Lefebvre CVs (EN + FR).
 # Edit this file, then run: node generate.mjs
-# Visual style matches Laurier’s EN 2026–27 CV template (Arial, blue headers, summary).
+# Human prose uses { en, fr } leaves; tech tokens stay English.
+
+locales: [en, fr]
+
+labels:
+  summary:
+    en: Summary
+    fr: Sommaire
+  education:
+    en: Education
+    fr: Formation
+  experience:
+    en: Experience
+    fr: Expérience
+  projects:
+    en: Projects
+    fr: Projets
+  skills:
+    en: Technical Skills
+    fr: Compétences techniques
+  coursework:
+    en: "Relevant Coursework: "
+    fr: "Cours pertinents : "
+  in_progress:
+    en: "In Progress"
+    fr: "En cours"
+  cgpa:
+    en: "CGPA: "
+    fr: "CGPA : "
 
 contact:
   name: Laurier Lefebvre
@@ -13,85 +41,149 @@ contact:
   github_label: github.com/SpeedyNarwhal
 
 subtitle:
-  software: Computer Science Student | Software Developer
-  aiml: Computer Science Student | AI & Machine Learning
+  software:
+    en: Computer Science Student | Software Developer
+    fr: Étudiant en informatique | Développeur logiciel
+  aiml:
+    en: Computer Science Student | AI & Machine Learning
+    fr: Étudiant en informatique | IA et apprentissage automatique
 
 summary:
-  software: >-
-    Computer Science student specializing in artificial intelligence with experience
-    leading the end-to-end delivery of Power Platform reservation applications used by
-    100+ employees. Bilingual in French and English, with hands-on software development,
-    automation, and IT support experience.
-  aiml: >-
-    Computer Science student specializing in artificial intelligence with hands-on
-    experience in deep learning, NLP, and applied ML, plus end-to-end delivery of Power
-    Platform applications used by 100+ employees. Bilingual in French and English.
+  software:
+    en: >-
+      Computer Science student specializing in artificial intelligence with experience
+      leading the end-to-end delivery of Power Platform reservation applications used by
+      100+ employees. Bilingual in French and English, with hands-on software development,
+      automation, and IT support experience.
+    fr: >-
+      Étudiant en informatique spécialisé en intelligence artificielle, ayant mené la
+      livraison de bout en bout d’applications de réservation Power Platform utilisées par
+      plus de 100 employés. Bilingue français-anglais, avec de l’expérience en développement
+      logiciel, automatisation et soutien TI.
+  aiml:
+    en: >-
+      Computer Science student specializing in artificial intelligence with hands-on
+      experience in deep learning, NLP, and applied ML, plus end-to-end delivery of Power
+      Platform applications used by 100+ employees. Bilingual in French and English.
+    fr: >-
+      Étudiant en informatique spécialisé en intelligence artificielle, avec une expérience
+      concrète en apprentissage profond, TALN et apprentissage automatique appliqué, ainsi
+      qu’en livraison de bout en bout d’applications Power Platform utilisées par plus de
+      100 employés. Bilingue français-anglais.
 
 education:
-  degree: Bachelor of Science (B.Sc.), Computer Science – Artificial Intelligence
-  school: McGill University
+  degree:
+    en: Bachelor of Science (B.Sc.), Computer Science – Artificial Intelligence
+    fr: Baccalauréat ès sciences (B. Sc.), informatique – intelligence artificielle
+  school:
+    en: McGill University
+    fr: Université McGill
   location: Montréal, QC
-  dates: Sept. 2023 – Expected Fall 2027
+  dates:
+    en: Sept. 2023 – Expected Fall 2027
+    fr: sept. 2023 – Prévu automne 2027
   gpa: "3.65 / 4.0"
 
-# Coursework: completed vs in-progress (order = display order)
 coursework:
   software:
     completed:
-      - Algorithms & Data Structures
-      - Software Design
-      - Database Systems
-      - Algorithm Design
-      - Programming Languages and Paradigms
-      - Artificial Intelligence
-      - Applied Machine Learning
-      - Statistics
+      - en: Algorithms & Data Structures
+        fr: Algorithmes et structures de données
+      - en: Software Design
+        fr: Conception de logiciels
+      - en: Database Systems
+        fr: Systèmes de bases de données
+      - en: Algorithm Design
+        fr: Conception d’algorithmes
+      - en: Programming Languages and Paradigms
+        fr: Langages et paradigmes de programmation
+      - en: Artificial Intelligence
+        fr: Intelligence artificielle
+      - en: Applied Machine Learning
+        fr: Apprentissage automatique appliqué
+      - en: Statistics
+        fr: Statistique
     in_progress:
-      - Deep Learning (Winter 2027)
+      - en: Deep Learning (Winter 2027)
+        fr: Apprentissage profond (hiver 2027)
   aiml:
     completed:
-      - Applied Machine Learning
-      - Artificial Intelligence
-      - Statistics
-      - Intro to Data Science
-      - Algorithms & Data Structures
-      - Algorithm Design
-      - Software Design
-      - Database Systems
+      - en: Applied Machine Learning
+        fr: Apprentissage automatique appliqué
+      - en: Artificial Intelligence
+        fr: Intelligence artificielle
+      - en: Statistics
+        fr: Statistique
+      - en: Intro to Data Science
+        fr: Introduction à la science des données
+      - en: Algorithms & Data Structures
+        fr: Algorithmes et structures de données
+      - en: Algorithm Design
+        fr: Conception d’algorithmes
+      - en: Software Design
+        fr: Conception de logiciels
+      - en: Database Systems
+        fr: Systèmes de bases de données
     in_progress:
-      - Deep Learning (Winter 2027)
+      - en: Deep Learning (Winter 2027)
+        fr: Apprentissage profond (hiver 2027)
 
 experience:
   - id: ucpr-swe
-    title: Student Software Engineer
-    org: United Counties of Prescott and Russell
+    title:
+      en: Student Software Engineer
+      fr: Stagiaire en développement logiciel
+    org:
+      en: United Counties of Prescott and Russell
+      fr: Comtés unis de Prescott et Russell
     location: L’Orignal, ON
-    dates: May 2026 – Aug. 2026
+    dates:
+      en: May 2026 – Aug. 2026
+      fr: mai 2026 – août 2026
     versions: [software, aiml]
     bullets:
-      - "Led requirements gathering and the end-to-end design and development of two internal reservation applications using Power Apps, Power Automate, and SharePoint, owning key UX and implementation decisions."
-      - "Built a shared-workspace reservation app with an interactive floor plan that displays workspace details and lets employees reserve available spaces."
-      - "Developed a shared-resource and vehicle reservation app with checkout and return workflows plus an API integration with Geotab."
-      - "Replaced manager-run manual processes with self-service tools used by 100+ employees; created user tutorials to support rollout and adoption."
+      - en: "Led requirements gathering and the end-to-end design and development of two internal reservation applications using Power Apps, Power Automate, and SharePoint, owning key UX and implementation decisions."
+        fr: "Dirigé la collecte des besoins ainsi que la conception et le développement de bout en bout de deux applications internes de réservation avec Power Apps, Power Automate et SharePoint, en assumant les décisions clés d’UX et d’implémentation."
+      - en: "Built a shared-workspace reservation app with an interactive floor plan that displays workspace details and lets employees reserve available spaces."
+        fr: "Conçu une application de réservation d’espaces de travail partagés avec un plan d’étage interactif affichant les détails des espaces et permettant aux employés de réserver les places disponibles."
+      - en: "Developed a shared-resource and vehicle reservation app with checkout and return workflows plus an API integration with Geotab."
+        fr: "Développé une application de réservation de ressources et de véhicules partagés avec des flux d’emprunt et de retour, ainsi qu’une intégration API avec Geotab."
+      - en: "Replaced manager-run manual processes with self-service tools used by 100+ employees; created user tutorials to support rollout and adoption."
+        fr: "Remplacé des processus manuels gérés par les gestionnaires par des outils libre-service utilisés par plus de 100 employés; créé des tutoriels pour soutenir le déploiement et l’adoption."
 
   - id: ucpr-it
-    title: Student Technician
-    org: United Counties of Prescott and Russell
+    title:
+      en: Student Technician
+      fr: Technicien étudiant
+    org:
+      en: United Counties of Prescott and Russell
+      fr: Comtés unis de Prescott et Russell
     location: L’Orignal, ON
-    dates: Summers 2024 & 2025
+    dates:
+      en: Summers 2024 & 2025
+      fr: Étés 2024 et 2025
     versions: [software, aiml]
     bullets:
-      - "Triaged and resolved issues from a queue of 300+ support tickets, working independently and collaborating with the IT team when needed."
-      - "Configured and deployed 200+ computers, cameras, phones, and tablets for integration with organizational systems."
+      - en: "Triaged and resolved issues from a queue of 300+ support tickets, working independently and collaborating with the IT team when needed."
+        fr: "Trié et résolu les problèmes d’une file de plus de 300 billets de soutien, en travaillant de façon autonome et en collaborant avec l’équipe TI au besoin."
+      - en: "Configured and deployed 200+ computers, cameras, phones, and tablets for integration with organizational systems."
+        fr: "Configuré et déployé plus de 200 ordinateurs, caméras, téléphones et tablettes pour leur intégration aux systèmes de l’organisation."
 
   - id: tucker-house
-    title: Social Media Coordinator
-    org: Tucker House Renewal Centre
+    title:
+      en: Social Media Coordinator
+      fr: Coordonnateur des médias sociaux
+    org:
+      en: Tucker House Renewal Centre
+      fr: Centre de renouveau Tucker House
     location: Rockland, ON
-    dates: June 2023 – Aug. 2023
+    dates:
+      en: June 2023 – Aug. 2023
+      fr: juin 2023 – août 2023
     versions: []
     bullets:
-      - "Created and published 20+ bilingual social posts and improved the organization’s website and registration workflows."
+      - en: "Created and published 20+ bilingual social posts and improved the organization’s website and registration workflows."
+        fr: "Créé et publié plus de 20 publications bilingues sur les médias sociaux et amélioré le site Web ainsi que les processus d’inscription de l’organisation."
 
 projects:
   - id: mtg-price-checker
@@ -100,8 +192,10 @@ projects:
     url: https://github.com/SpeedyNarwhal/MTG-Price-Checker
     versions: [software]
     bullets:
-      - "Built a desktop/CLI tool that compares Magic: The Gathering singles prices across Canadian retailers and generates per-store shopping lists from a decklist."
-      - "Packaged a Windows executable release with live progress UI and a price matrix highlighting cheapest options."
+      - en: "Built a desktop/CLI tool that compares Magic: The Gathering singles prices across Canadian retailers and generates per-store shopping lists from a decklist."
+        fr: "Conçu un outil bureau/CLI qui compare les prix des cartes Magic: The Gathering chez des détaillants canadiens et génère des listes d’achat par magasin à partir d’une decklist."
+      - en: "Packaged a Windows executable release with live progress UI and a price matrix highlighting cheapest options."
+        fr: "Emballé une version exécutable Windows avec une interface de progression en direct et une matrice de prix mettant en évidence les options les moins chères."
 
   - id: distilbert-ag-news
     name: AG News DistilBERT Sequence Study
@@ -109,8 +203,10 @@ projects:
     url: https://github.com/SpeedyNarwhal/ag-news-transformer-sequence-study
     versions: [software, aiml]
     bullets:
-      - "Fine-tuned DistilBERT for AG News topic classification, reaching 94.76% test accuracy with full fine-tuning."
-      - "Studied sequence-length and partial fine-tuning trade-offs; fine-tuning the last two blocks matched full fine-tuning within ~0.4 points while training faster and using less GPU memory."
+      - en: "Fine-tuned DistilBERT for AG News topic classification, reaching 94.76% test accuracy with full fine-tuning."
+        fr: "Affiné DistilBERT pour la classification thématique AG News, atteignant une précision de test de 94,76 % avec un fine-tuning complet."
+      - en: "Studied sequence-length and partial fine-tuning trade-offs; fine-tuning the last two blocks matched full fine-tuning within ~0.4 points while training faster and using less GPU memory."
+        fr: "Étudié les compromis sur la longueur de séquence et le fine-tuning partiel; l’affinage des deux derniers blocs s’approche du fine-tuning complet à ~0,4 point près, tout en entraînant plus vite et en utilisant moins de mémoire GPU."
 
   - id: fashion-mnist
     name: Fashion-MNIST Classification Study
@@ -118,8 +214,10 @@ projects:
     url: https://github.com/SpeedyNarwhal/fashion-mnist-classification-study
     versions: [software, aiml]
     bullets:
-      - "Compared a NumPy MLP implemented from scratch (backprop, SGD, regularization), a CNN, and transfer learning with pretrained ResNet-18."
-      - "CNN reached 91.54% test accuracy, outperforming the best MLP (88.41%) and a frozen ImageNet ResNet-18 head (87.98%)."
+      - en: "Compared a NumPy MLP implemented from scratch (backprop, SGD, regularization), a CNN, and transfer learning with pretrained ResNet-18."
+        fr: "Comparé un MLP NumPy implémenté from scratch (rétropropagation, SGD, régularisation), un CNN et l’apprentissage par transfert avec ResNet-18 préentraîné."
+      - en: "CNN reached 91.54% test accuracy, outperforming the best MLP (88.41%) and a frozen ImageNet ResNet-18 head (87.98%)."
+        fr: "Le CNN a atteint 91,54 % de précision de test, surpassant le meilleur MLP (88,41 %) et une tête ResNet-18 ImageNet figée (87,98 %)."
 
   - id: got-dialogue
     name: Game of Thrones Side-Character Dialogue Analysis
@@ -127,8 +225,10 @@ projects:
     url: https://github.com/SpeedyNarwhal/Game_of_Thrones_Side_Character_Dialogue_Analysis
     versions: [aiml]
     bullets:
-      - "Designed a thematic typology and manually annotated ~1,460 dialogue lines across three characters; reconciled labels via majority vote and inter-coder consensus."
-      - "Applied TF–IDF and season-level topic distributions; documented a reproducible analysis and report on GitHub."
+      - en: "Designed a thematic typology and manually annotated ~1,460 dialogue lines across three characters; reconciled labels via majority vote and inter-coder consensus."
+        fr: "Conçu une typologie thématique et annoté manuellement ~1 460 répliques pour trois personnages; réconcilié les étiquettes par vote majoritaire et consensus entre codeurs."
+      - en: "Applied TF–IDF and season-level topic distributions; documented a reproducible analysis and report on GitHub."
+        fr: "Appliqué TF–IDF et des distributions de sujets par saison; documenté une analyse et un rapport reproductibles sur GitHub."
 
   - id: caterpillar
     name: Caterpillar Game
@@ -136,27 +236,41 @@ projects:
     url: https://github.com/SpeedyNarwhal/Caterpillar-Game
     versions: []
     bullets:
-      - "Implemented a linked-list caterpillar, 2D tile movement, and food effects (grow, reverse, recolor, remove segments)."
+      - en: "Implemented a linked-list caterpillar, 2D tile movement, and food effects (grow, reverse, recolor, remove segments)."
+        fr: "Implémenté une chenille en liste chaînée, un déplacement sur tuiles 2D et des effets alimentaires (croissance, inversion, recoloration, retrait de segments)."
 
-# Compact pipe-separated skill groups (uploaded layout)
 skills:
   software:
-    - "Programming: Python, Java, C, SQL"
-    - "Platforms: Power Apps, Power Automate, SharePoint"
-    - "Tools & APIs: Git, GitHub, Geotab API"
-    - "Data & AI: pandas, NLP, TF-IDF, topic distributions, data visualization"
-    - "Languages: French and English (fluent)"
+    - en: "Programming: Python, Java, C, SQL"
+      fr: "Programmation : Python, Java, C, SQL"
+    - en: "Platforms: Power Apps, Power Automate, SharePoint"
+      fr: "Plateformes : Power Apps, Power Automate, SharePoint"
+    - en: "Tools & APIs: Git, GitHub, Geotab API"
+      fr: "Outils et API : Git, GitHub, Geotab API"
+    - en: "Data & AI: pandas, NLP, TF-IDF, topic distributions, data visualization"
+      fr: "Données et IA : pandas, TALN, TF-IDF, distributions de sujets, visualisation de données"
+    - en: "Languages: French and English (fluent)"
+      fr: "Langues : français et anglais (courant)"
   aiml:
-    - "Programming: Python, Java, C, SQL"
-    - "Platforms: Power Apps, Power Automate, SharePoint"
-    - "Tools & APIs: Git, GitHub"
-    - "Data & AI: PyTorch, Hugging Face, NumPy, scikit-learn, pandas, NLP, TF-IDF"
-    - "Languages: French and English (fluent)"
+    - en: "Programming: Python, Java, C, SQL"
+      fr: "Programmation : Python, Java, C, SQL"
+    - en: "Platforms: Power Apps, Power Automate, SharePoint"
+      fr: "Plateformes : Power Apps, Power Automate, SharePoint"
+    - en: "Tools & APIs: Git, GitHub"
+      fr: "Outils et API : Git, GitHub"
+    - en: "Data & AI: PyTorch, Hugging Face, NumPy, scikit-learn, pandas, NLP, TF-IDF"
+      fr: "Données et IA : PyTorch, Hugging Face, NumPy, scikit-learn, pandas, TALN, TF-IDF"
+    - en: "Languages: French and English (fluent)"
+      fr: "Langues : français et anglais (courant)"
 
 versions:
   software:
-    output: Laurier_Lefebvre_CV_Software.docx
     sections: [experience, projects, skills]
+    output:
+      en: Laurier_Lefebvre_CV_Software.docx
+      fr: Laurier_Lefebvre_CV_Software_FR.docx
   aiml:
-    output: Laurier_Lefebvre_CV_AIML.docx
     sections: [projects, experience, skills]
+    output:
+      en: Laurier_Lefebvre_CV_AIML.docx
+      fr: Laurier_Lefebvre_CV_AIML_FR.docx

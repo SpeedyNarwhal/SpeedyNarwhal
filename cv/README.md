@@ -2,21 +2,25 @@
 
 Visual style matches Laurier’s EN 2026–27 CV template (Arial, blue section headers, summary + subtitle, compact skills).
 
-Edit [`data.yaml`](data.yaml), then regenerate both one-page CVs:
+English and French strings live in [`data.yaml`](data.yaml) as `{ en, fr }` leaves. Edit that file, then:
 
 ```bash
 node generate.mjs
 ```
 
-Outputs (DOCX + PDF for each):
+## Outputs (4 CVs × DOCX + PDF)
 
-- [`Laurier_Lefebvre_CV_Software.pdf`](Laurier_Lefebvre_CV_Software.pdf) / [`.docx`](Laurier_Lefebvre_CV_Software.docx) — software engineering focus
-- [`Laurier_Lefebvre_CV_AIML.pdf`](Laurier_Lefebvre_CV_AIML.pdf) / [`.docx`](Laurier_Lefebvre_CV_AIML.docx) — AI / ML focus
+| File | Use |
+|---|---|
+| [`Laurier_Lefebvre_CV_AIML.pdf`](Laurier_Lefebvre_CV_AIML.pdf) | AI/ML — English (linked on profile README) |
+| [`Laurier_Lefebvre_CV_AIML_FR.pdf`](Laurier_Lefebvre_CV_AIML_FR.pdf) | AI/ML — French (linked on profile README) |
+| [`Laurier_Lefebvre_CV_Software.pdf`](Laurier_Lefebvre_CV_Software.pdf) | Software — English (optional; not on profile README) |
+| [`Laurier_Lefebvre_CV_Software_FR.pdf`](Laurier_Lefebvre_CV_Software_FR.pdf) | Software — French (optional; not on profile README) |
+
+Matching `.docx` files are generated beside each PDF.
 
 PDF conversion uses LibreOffice (`soffice`) when available, otherwise Word via `powershell.exe` on WSL/Windows.
 
-Tag entries with `versions: [software]`, `[aiml]`, or both. Empty `versions: []` hides an entry.
+Tag experience/projects with `versions: [software]`, `[aiml]`, or both. Empty `versions: []` hides an entry.
 
-Quote bullet strings that contain colons (e.g. `Magic: The Gathering`), or YAML will split them.
-
-Requires Node.js and `npm install` in this folder (dependencies: `docx`, `js-yaml`).
+Quote bullet strings that contain colons (e.g. `Magic: The Gathering`) inside the `en`/`fr` values.
