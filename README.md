@@ -25,5 +25,5 @@ and building practical software applications.
 - [Game of Thrones Side Character Dialogue Analysis](https://github.com/SpeedyNarwhal/Game_of_Thrones_Side_Character_Dialogue_Analysis) Manual topic annotation of GoT side-character dialogue with season-level distributions and TF-IDF analysis.
 ### Links
 - [LinkedIn](https://www.linkedin.com/in/laurier-lefebvre/)
-- [Resume (AI/ML — English)](cv/Laurier_Lefebvre_CV_AIML.pdf)
-- [CV (IA/AA — Français)](cv/Laurier_Lefebvre_CV_AIML_FR.pdf)
+- [Resume - English](cv/Laurier_Lefebvre_CV_AIML.pdf)
+- [CV - Français](cv/Laurier_Lefebvre_CV_AIML_FR.pdf)
