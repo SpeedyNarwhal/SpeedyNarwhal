@@ -1,6 +1,6 @@
 # Single source of truth for Laurier Lefebvre CVs.
 # Edit this file, then run: node generate.mjs
-# Outputs: Laurier_Lefebvre_CV_Software.docx, Laurier_Lefebvre_CV_AIML.docx
+# Visual style matches Laurier’s EN 2026–27 CV template (Arial, blue headers, summary).
 
 contact:
   name: Laurier Lefebvre
@@ -12,61 +12,84 @@ contact:
   github: https://github.com/SpeedyNarwhal
   github_label: github.com/SpeedyNarwhal
 
+subtitle:
+  software: Computer Science Student | Software Developer
+  aiml: Computer Science Student | AI & Machine Learning
+
+summary:
+  software: >-
+    Computer Science student specializing in artificial intelligence with experience
+    leading the end-to-end delivery of Power Platform reservation applications used by
+    100+ employees. Bilingual in French and English, with hands-on software development,
+    automation, and IT support experience.
+  aiml: >-
+    Computer Science student specializing in artificial intelligence with hands-on
+    experience in deep learning, NLP, and applied ML, plus end-to-end delivery of Power
+    Platform applications used by 100+ employees. Bilingual in French and English.
+
 education:
-  degree: B.Sc. Computer Science — Artificial Intelligence
+  degree: Bachelor of Science (B.Sc.), Computer Science – Artificial Intelligence
   school: McGill University
   location: Montréal, QC
-  dates: Sept 2023 – Expected Fall 2027
+  dates: Sept. 2023 – Expected Fall 2027
   gpa: "3.65 / 4.0"
 
-# Coursework lists differ by version (order = display order)
+# Coursework: completed vs in-progress (order = display order)
 coursework:
   software:
-    - Software Design
-    - Database Systems
-    - Algorithms and Data Structures
-    - Algorithm Design
-    - Programming Languages and Paradigms
-    - COMP 424 Artificial Intelligence
-    - COMP 551 Applied Machine Learning
+    completed:
+      - Algorithms & Data Structures
+      - Software Design
+      - Database Systems
+      - Algorithm Design
+      - Programming Languages and Paradigms
+      - Artificial Intelligence
+      - Applied Machine Learning
+      - Statistics
+    in_progress:
+      - Deep Learning (Winter 2027)
   aiml:
-    - COMP 551 Applied Machine Learning
-    - COMP 424 Artificial Intelligence
-    - ECSE 552 Deep Learning (in progress, Winter 2027)
-    - Intro to Data Science
-    - Algorithms and Data Structures
-    - Algorithm Design
-    - Software Design
+    completed:
+      - Applied Machine Learning
+      - Artificial Intelligence
+      - Statistics
+      - Intro to Data Science
+      - Algorithms & Data Structures
+      - Algorithm Design
+      - Software Design
+      - Database Systems
+    in_progress:
+      - Deep Learning (Winter 2027)
 
 experience:
   - id: ucpr-swe
     title: Student Software Engineer
     org: United Counties of Prescott and Russell
     location: L’Orignal, ON
-    dates: May 2026 – Aug 2026
+    dates: May 2026 – Aug. 2026
     versions: [software, aiml]
     bullets:
-      - "Led requirements gathering and end-to-end design of two internal reservation apps (Power Apps, Power Automate, SharePoint), owning key UX and implementation decisions."
-      - "Built a shared-workspace reservation app with an interactive floor plan for viewing workspace details and booking available spaces."
-      - "Developed a shared-resource and vehicle reservation app with checkout/return workflows and a Geotab API integration."
-      - "Replaced manager-run manual processes with self-service tools used by 100+ employees; wrote user tutorials to support rollout and adoption."
+      - "Led requirements gathering and the end-to-end design and development of two internal reservation applications using Power Apps, Power Automate, and SharePoint, owning key UX and implementation decisions."
+      - "Built a shared-workspace reservation app with an interactive floor plan that displays workspace details and lets employees reserve available spaces."
+      - "Developed a shared-resource and vehicle reservation app with checkout and return workflows plus an API integration with Geotab."
+      - "Replaced manager-run manual processes with self-service tools used by 100+ employees; created user tutorials to support rollout and adoption."
 
   - id: ucpr-it
-    title: Information Technology Student
+    title: Student Technician
     org: United Counties of Prescott and Russell
     location: L’Orignal, ON
     dates: Summers 2024 & 2025
     versions: [software, aiml]
     bullets:
-      - "Triaged and resolved issues from a queue of 300+ support tickets, working independently and with the IT team as needed."
+      - "Triaged and resolved issues from a queue of 300+ support tickets, working independently and collaborating with the IT team when needed."
       - "Configured and deployed 200+ computers, cameras, phones, and tablets for integration with organizational systems."
 
   - id: tucker-house
     title: Social Media Coordinator
     org: Tucker House Renewal Centre
     location: Rockland, ON
-    dates: June 2023 – Aug 2023
-    versions: []  # omit by default; add software/aiml if you want it back
+    dates: June 2023 – Aug. 2023
+    versions: []
     bullets:
       - "Created and published 20+ bilingual social posts and improved the organization’s website and registration workflows."
 
@@ -111,24 +134,28 @@ projects:
     name: Caterpillar Game
     stack: Java
     url: https://github.com/SpeedyNarwhal/Caterpillar-Game
-    versions: []  # optional SWE filler if space allows later
+    versions: []
     bullets:
       - "Implemented a linked-list caterpillar, 2D tile movement, and food effects (grow, reverse, recolor, remove segments)."
 
+# Compact pipe-separated skill groups (uploaded layout)
 skills:
   software:
-    - "Languages: Python, Java, C, SQL"
-    - "Tools: Git, Power Apps, Power Automate, SharePoint, REST APIs"
-    - "Other: bilingual (French & English)"
+    - "Programming: Python, Java, C, SQL"
+    - "Platforms: Power Apps, Power Automate, SharePoint"
+    - "Tools & APIs: Git, GitHub, Geotab API"
+    - "Data & AI: pandas, NLP, TF-IDF, topic distributions, data visualization"
+    - "Languages: French and English (fluent)"
   aiml:
-    - "Languages: Python, Java, C, SQL"
-    - "ML / Data: PyTorch, Hugging Face Transformers, NumPy, scikit-learn, pandas"
-    - "Tools: Git, Power Platform; bilingual (French & English)"
+    - "Programming: Python, Java, C, SQL"
+    - "Platforms: Power Apps, Power Automate, SharePoint"
+    - "Tools & APIs: Git, GitHub"
+    - "Data & AI: PyTorch, Hugging Face, NumPy, scikit-learn, pandas, NLP, TF-IDF"
+    - "Languages: French and English (fluent)"
 
 versions:
   software:
     output: Laurier_Lefebvre_CV_Software.docx
-    # section order after header + education
     sections: [experience, projects, skills]
   aiml:
     output: Laurier_Lefebvre_CV_AIML.docx

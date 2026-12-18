@@ -1,6 +1,6 @@
 # CV generator
 
-Jake’s Resume–inspired layout (single column, small-caps sections, two-line entries, navy accent) — ATS-safe.
+Visual style matches Laurier’s EN 2026–27 CV template (Arial, blue section headers, summary + subtitle, compact skills).
 
 Edit [`data.yaml`](data.yaml), then regenerate both one-page CVs:
 
@@ -18,7 +18,5 @@ PDF conversion uses LibreOffice (`soffice`) when available, otherwise Word via `
 Tag entries with `versions: [software]`, `[aiml]`, or both. Empty `versions: []` hides an entry.
 
 Quote bullet strings that contain colons (e.g. `Magic: The Gathering`), or YAML will split them.
-
-The previous Word CV is archived under [`archive/`](archive/).
 
 Requires Node.js and `npm install` in this folder (dependencies: `docx`, `js-yaml`).
